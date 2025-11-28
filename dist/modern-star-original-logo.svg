@@ -1,0 +1,50 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="512" height="512" fill="white"/>
+  
+  <!-- Main frame -->
+  <rect x="124" y="131" width="264" height="80" fill="none" stroke="#1e40af" stroke-width="8" rx="4"/>
+  
+  <!-- Car body -->
+  <path d="M75 160 Q75 150 85 150 L180 150 Q200 150 220 160 L380 160 Q400 160 420 170 L430 180 Q435 185 435 195 L435 220 Q435 230 425 230 L85 230 Q75 230 75 220 Z" fill="#1e40af"/>
+  
+  <!-- Car windshield -->
+  <path d="M180 150 Q190 140 210 140 L300 140 Q320 140 330 150 L380 160 L220 160 Z" fill="#3b82f6"/>
+  
+  <!-- Car details -->
+  <path d="M85 180 Q90 175 100 175 L150 175 Q160 175 165 180 L165 200 Q165 210 155 210 L100 210 Q90 210 85 200 Z" fill="white"/>
+  
+  <!-- Front wheel -->
+  <circle cx="120" cy="230" r="25" fill="#1e40af" stroke="white" stroke-width="3"/>
+  <circle cx="120" cy="230" r="15" fill="white"/>
+  <circle cx="120" cy="230" r="8" fill="#1e40af"/>
+  
+  <!-- Rear wheel -->
+  <circle cx="340" cy="230" r="25" fill="#1e40af" stroke="white" stroke-width="3"/>
+  <circle cx="340" cy="230" r="15" fill="white"/>
+  <circle cx="340" cy="230" r="8" fill="#1e40af"/>
+  
+  <!-- Speed lines -->
+  <path d="M380 190 L420 185" stroke="#1e40af" stroke-width="3" stroke-linecap="round"/>
+  <path d="M385 200 L415 195" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+  <path d="M390 210 L410 205" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Brand text -->
+  <text x="256" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#1e40af">MODERN STAR</text>
+  <text x="256" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#6b7280">CAR WASH</text>
+  
+  <!-- Stars -->
+  <polygon points="230,350 235,360 245,360 237,367 240,377 230,370 220,377 223,367 215,360 225,360" fill="#1e40af"/>
+  <polygon points="256,350 261,360 271,360 263,367 266,377 256,370 246,377 249,367 241,360 251,360" fill="#1e40af"/>
+  <polygon points="282,350 287,360 297,360 289,367 292,377 282,370 272,377 275,367 267,360 277,360" fill="#1e40af"/>
+  
+  <!-- Bottom shield shape -->
+  <path d="M125 340 Q125 335 130 335 L382 335 Q387 335 387 340 L387 370 Q387 385 372 390 L256 395 L140 390 Q125 385 125 370 Z" fill="none" stroke="#1e40af" stroke-width="3"/>
+</svg>

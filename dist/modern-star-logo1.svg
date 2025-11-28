@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs>
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0284c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0369a1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Car Silhouette -->
+  <g transform="translate(50, 60)">
+    <!-- Main Car Body -->
+    <path d="M20 60 Q20 50 30 50 L140 50 Q160 50 160 60 L160 80 Q160 90 150 90 L30 90 Q20 90 20 80 Z" fill="#1f2937"/>
+    
+    <!-- Car Roof -->
+    <path d="M45 50 Q45 30 60 30 L120 30 Q135 30 135 50" fill="#1f2937"/>
+    
+    <!-- Windshield -->
+    <path d="M50 50 Q50 35 65 35 L115 35 Q130 35 130 50" fill="#374151" opacity="0.8"/>
+    
+    <!-- Front Wheel -->
+    <circle cx="50" cy="90" r="15" fill="#1f2937"/>
+    <circle cx="50" cy="90" r="8" fill="#6b7280"/>
+    
+    <!-- Rear Wheel -->
+    <circle cx="130" cy="90" r="15" fill="#1f2937"/>
+    <circle cx="130" cy="90" r="8" fill="#6b7280"/>
+    
+    <!-- Car Details -->
+    <rect x="60" y="55" width="8" height="4" rx="1" fill="#6b7280"/>
+    <rect x="70" y="55" width="8" height="4" rx="1" fill="#6b7280"/>
+    <rect x="102" y="55" width="8" height="4" rx="1" fill="#6b7280"/>
+    <rect x="112" y="55" width="8" height="4" rx="1" fill="#6b7280"/>
+    
+    <!-- Front Grille -->
+    <rect x="15" y="65" width="5" height="10" rx="1" fill="#6b7280"/>
+    
+    <!-- Side Mirror -->
+    <ellipse cx="45" cy="45" rx="3" ry="2" fill="#1f2937"/>
+  </g>
+  
+  <!-- Water Splash Effect -->
+  <g transform="translate(200, 40)">
+    <!-- Main Water Splash -->
+    <path d="M0 60 Q10 40 25 45 Q35 50 40 35 Q45 20 55 25 Q65 30 70 15 Q75 0 85 10 Q90 15 85 25 Q80 35 70 40 Q60 45 50 50 Q40 55 30 60 Q20 65 10 70 Q0 75 0 60 Z" fill="url(#waterGradient)"/>
+    
+    <!-- Water Droplets -->
+    <circle cx="75" cy="20" r="4" fill="#0ea5e9"/>
+    <circle cx="85" cy="35" r="3" fill="#0284c7"/>
+    <circle cx="65" cy="10" r="2" fill="#0ea5e9"/>
+    <circle cx="90" cy="25" r="2.5" fill="#0284c7"/>
+    
+    <!-- Small Splash Particles -->
+    <circle cx="95" cy="15" r="1.5" fill="#0ea5e9"/>
+    <circle cx="80" cy="5" r="1" fill="#0284c7"/>
+    <circle cx="70" cy="25" r="1.5" fill="#0ea5e9"/>
+    <circle cx="60" cy="35" r="1" fill="#0284c7"/>
+    
+    <!-- Water Stream Lines -->
+    <path d="M10 50 Q20 45 30 50" stroke="#0ea5e9" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M15 65 Q25 60 35 65" stroke="#0284c7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <path d="M5 75 Q15 70 25 75" stroke="#0ea5e9" stroke-width="1" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
